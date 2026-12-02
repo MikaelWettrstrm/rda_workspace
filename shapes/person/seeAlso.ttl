@@ -7,4 +7,5 @@ kbv:seeAlsoShape
     a sh:PropertyShape ;
     sh:path kbv:seeAlso ;
     sh:nodeKind sh:IRI ;
+    sh:deactivated true ;
     sh:severity sh:warning .

@@ -11,8 +11,8 @@
 <tr><td>valueNodeType</td><td>Literal</td></tr>
 <tr><td>valueDataType</td><td>xsd:string</td></tr>
 <tr><td>KBV IRI</td><td>https://id.kb.se/vocab/name</td></tr>
-<tr><td>RDA</td><td>name of person</td></tr>
-<tr><td>RDA IRI</td><td>http://rdaregistry.info/Elements/a/P50111</td></tr>
+<tr><td>RDA</td><td>name of agent</td></tr>
+<tr><td>RDA IRI</td><td>http://rdaregistry.info/Elements/a/P50385</td></tr>
 <tr><td>mapping</td><td>narrowMatch</td></tr>
 <tr><td>status</td><td>active</td></tr>
 <tr><td>severity</td><td>violation</td></tr>

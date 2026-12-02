@@ -11,6 +11,4 @@ kbv:PersonShape
     sh:property kbv:birthDateShape ;
     sh:property kbv:deathDateShape ;
     sh:property kbv:fullerFormOfNameShape ;
-    sh:property kbv:descriptionShape ;
-    sh:property kbv:associatedLanguageShape ;
-    sh:property kbv:seeAlsoShape .
+    sh:property kbv:descriptionShape .
