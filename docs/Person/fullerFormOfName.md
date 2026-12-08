@@ -1,4 +1,4 @@
-# Fullständig namnform
+# Fullständig namnform (Deferred)
 
 <table>
 <tr><td>shapeID</td><td>Person</td></tr>
@@ -14,5 +14,10 @@
 <tr><td>RDA</td><td>fuller form of name</td></tr>
 <tr><td>RDA IRI</td><td>http://rdaregistry.info/Elements/a/P50115</td></tr>
 <tr><td>mapping</td><td>exactMatch</td></tr>
-<tr><td>status</td><td>active</td></tr>
+<tr><td>status</td><td>deferred</td></tr>
+<tr><td>severity</td><td>warning</td></tr>
+<tr><td>message</td><td>"Obligatoriskt om det behövs för att särskilja."@sv</td></tr>
+<tr><td>marc21</td><td>100 $q 378 $q</td></tr>
+<tr><td>marc21Note</td><td>100 $q i bib</td></tr>
+<tr><td>modellingNote</td><td>Ta bort "fullständigare namnform", 100 $q ska vara kvar i marcexporten men inte i kbv. Vi vill ha en egenskap kvar som heter "fullständig namnform" som nu är "fullständigare namnform - person"</td></tr>
 </table>

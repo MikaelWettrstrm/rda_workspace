@@ -7,7 +7,8 @@ kbv:deathDateShape
     a sh:PropertyShape ;
     sh:path kbv:deathDate ;
     sh:datatype xsd:date ;
+    sh:minCount 1 ;
     sh:maxCount 1 ;
     skos:exactMatch <http://rdaregistry.info/Elements/a/P50120> ;
     sh:severity sh:warning ;
-    sh:message ""Obligatoriskt… Födelsetid bör anges som årtal eller fullständigt datum."@sv ."@sv .
+    sh:message ""Obligatoriskt. Ange om det går att fastställa."@sv "Dödstid bör anges som årtal eller fullständigt datum."@sv ."@sv .

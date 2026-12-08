@@ -14,4 +14,5 @@
 <tr><td>RDA IRI</td><td>http://rdaregistry.info/Elements/a/P50347</td></tr>
 <tr><td>status</td><td>deferred</td></tr>
 <tr><td>modellingNote</td><td>Tas bort och ersätts av två egenskaper: birthDate och deathDate</td></tr>
+<tr><td>normalizationNote</td><td>Flytta uppgifter i lifeSpan till birthDate och deathDate</td></tr>
 </table>

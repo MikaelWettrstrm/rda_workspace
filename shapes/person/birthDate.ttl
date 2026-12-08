@@ -7,7 +7,8 @@ kbv:birthDateShape
     a sh:PropertyShape ;
     sh:path kbv:birthDate ;
     sh:datatype xsd:date ;
+    sh:minCount 1 ;
     sh:maxCount 1 ;
     skos:exactMatch <http://rdaregistry.info/Elements/a/P50121> ;
     sh:severity sh:warning ;
-    sh:message ""Obligatoriskt… Födelsetid bör anges som årtal eller fullständigt datum."@sv ."@sv .
+    sh:message ""Obligatoriskt. Ange om det går att fastställa."@sv; Födelsetid bör anges som årtal eller fullständigt datum."@sv ."@sv .

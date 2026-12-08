@@ -9,5 +9,6 @@ kbv:nameShape
     sh:datatype xsd:string ;
     sh:minCount 1 ;
     sh:maxCount 1 ;
+    skos:exactMatch <http://rdaregistry.info/Elements/a/P50385> ;
     sh:severity sh:violation ;
-    sh:message ""Obligatoriskt…". @sv."@sv .
+    sh:message ""Obligatoriskt att ange antingen Namn eller Förnamn och Efternamn". @sv."@sv .

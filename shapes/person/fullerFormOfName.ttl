@@ -7,4 +7,7 @@ kbv:fullerFormOfNameShape
     a sh:PropertyShape ;
     sh:path kbv:fullerFormOfName ;
     sh:datatype xsd:string ;
-    skos:exactMatch <http://rdaregistry.info/Elements/a/P50115> .
+    skos:exactMatch <http://rdaregistry.info/Elements/a/P50115> ;
+    sh:deactivated true ;
+    sh:severity sh:warning ;
+    sh:message ""Obligatoriskt om det behövs för att särskilja."@sv"@sv .
