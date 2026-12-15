@@ -15,6 +15,6 @@
 <tr><td>mapping</td><td>exactMatch</td></tr>
 <tr><td>status</td><td>deferred</td></tr>
 <tr><td>marc21Note</td><td>Generell fråga: Funkar det att mappa narrowMatch; flera narrowMatch mappningar eller bättre med en överordnad eg … agent (när rda har person), eller både och?</td></tr>
-<tr><td>normalizationNote</td><td>https://api.triplydb.com/s/BcgJBdd_W</td></tr>
-<tr><td>comment</td><td>Framgår av de resurser personen skapat/medverkat i.? Kan anges i Beskrivning (Note on person).?</td></tr>
+<tr><td>normalizationNote</td><td>https://api.triplydb.com/s/BcgJBdd_W ; </td></tr>
+<tr><td>comment</td><td>Framgår av de resurser personen skapat/medverkat i.? Kan anges i Beskrivning (Note on person).? Ta bort! Ange i Beskrivning om viktigt för att särkilja t.ex översättare</td></tr>
 </table>

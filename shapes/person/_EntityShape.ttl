@@ -10,4 +10,5 @@ kbv:PersonShape
     sh:property kbv:givenNameShape ;
     sh:property kbv:birthDateShape ;
     sh:property kbv:deathDateShape ;
-    sh:property kbv:descriptionShape .
+    sh:property kbv:descriptionShape ;
+    sh:property kbv:numerationShape .

@@ -19,5 +19,6 @@
 <tr><td>message</td><td>"Obligatoriskt om det behövs för att särskilja."@sv</td></tr>
 <tr><td>marc21</td><td>100 $q 378 $q</td></tr>
 <tr><td>marc21Note</td><td>100 $q i bib</td></tr>
-<tr><td>modellingNote</td><td>Ta bort "fullständigare namnform", 100 $q ska vara kvar i marcexporten men inte i kbv. Vi vill ha en egenskap kvar som heter "fullständig namnform" som nu är "fullständigare namnform - person"</td></tr>
+<tr><td>modellingNote</td><td>Behåll "fullständigare namnform" X00 $q, avvakta med att exportera till 378 $q. Byt label till "fullständig namnform".Ta bort "fullständigare namnform - person". Fundera på att ta bort egenskapen helt och ange i Variant? </td></tr>
+<tr><td>issueLink</td><td>https://kbse.atlassian.net/browse/FMT-683</td></tr>
 </table>
